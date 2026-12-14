@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#17130f" />
+    <meta name="description" content="لا ميزون برفومي - عطور أصلية وتقسيمات مختارة للتجربة والهدية." />
+    <title>La Maison Parfumi | لا ميزون برفومي</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2317130f'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%23fff' font-size='18' font-family='serif'%3ELMP%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      <span>توصيل متوفر داخل موريتانيا</span>
+      <span class="announcement-dot"></span>
+      <span>تغليف فاخر ومغلق بإتقان</span>
+    </div>
+
+    <header class="header">
+      <a class="brand" href="#" aria-label="العودة للرئيسية">
+        <span class="brand-mark">LMP</span>
+        <span class="brand-name">La Maison<br /><strong>Parfumi</strong></span>
+      </a>
+      <nav class="nav" aria-label="القائمة الرئيسية">
+        <a href="#shop">المتجر</a>
+        <a href="#story">قصتنا</a>
+        <a href="#services">الخدمات</a>
+      </nav>
+      <button class="cart-button" id="cartButton" type="button" aria-label="فتح سلة الطلبات">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L20.6 7H7.1M10 20a1 1 0 1 1-2 0 1 1 0 0 1 2 0Zm9 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"/></svg>
+        <span>السلة</span>
+        <b id="cartCount">0</b>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">اختيارات فاخرة من العطور</p>
+          <h1>عطرك، بطريقتك.</h1>
+          <p class="hero-text">اختر عطرك المفضل وأحجامه: 5 مل، 10 مل، 20 مل أو العبوة الكاملة 100 مل.</p>
+          <a class="primary-button" href="#shop">اكتشف المجموعة <span>←</span></a>
+        </div>
+        <div class="hero-art" aria-label="مجموعة عطور">
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+          <div class="bottle bottle-back"><i></i><span>20 ml</span></div>
+          <div class="bottle bottle-main"><i></i><span>100 ml</span></div>
+          <div class="bottle bottle-front"><i></i><span>5 ml</span></div>
+        </div>
+      </section>
+
+      <section class="trust-bar" id="services" aria-label="مميزات المتجر">
+        <article><strong>01</strong><div><b>عطور مختارة</b><span>تجارب عطرية مميزة</span></div></article>
+        <article><strong>02</strong><div><b>أحجام متعددة</b><span>من التجربة إلى العبوة الكاملة</span></div></article>
+        <article><strong>03</strong><div><b>طلب سريع</b><span>طلبك يرسل مباشرة عبر واتساب</span></div></article>
+      </section>
+
+      <section class="shop" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">مجموعة مختارة</p>
+            <h2>استكشف العطور</h2>
+          </div>
+          <label class="search">
+            <span class="sr-only">البحث عن عطر</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+            <input id="searchInput" type="search" placeholder="ابحث عن عطر…" />
+          </label>
+        </div>
+        <div class="filters" id="filters">
+          <button class="active" type="button" data-filter="الكل">الكل</button>
+          <button type="button" data-filter="زهري">زهري</button>
+          <button type="button" data-filter="خشبي">خشبي</button>
+          <button type="button" data-filter="شرقي">شرقي</button>
+          <button type="button" data-filter="منعش">منعش</button>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+        <p class="empty-state" id="emptyState" hidden>لا توجد نتائج مطابقة للبحث.</p>
+      </section>
+
+      <section class="story" id="story">
+        <div class="story-copy">
+          <p class="eyebrow">لا ميزون برفومي</p>
+          <h2>رائحتك تبدأ بتفاصيل صغيرة.</h2>
+          <p>نوفر تقسيماً عملياً من العطور المختارة، لتجربة المذاق العطري قبل اختيار عبوتك الكاملة.</p>
+        </div>
+        <div class="size-list" aria-label="أحجام العبوات">
+          <span>5 مل</span><b>+</b><span>10 مل</span><b>+</b><span>20 مل</span><b>+</b><span>100 مل</span>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#"><span class="brand-mark">LMP</span><span class="brand-name">La Maison<br /><strong>Parfumi</strong></span></a>
+      <p>موريتانيا · نوصل داخل جميع الولايات</p>
+      <a class="footer-whatsapp" href="https://wa.me/22234342784" target="_blank" rel="noopener">واتساب <span>222 34342784</span></a>
+    </footer>
+
+    <div class="cart-overlay" id="cartOverlay" hidden></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="سلة الطلبات" aria-hidden="true">
+      <div class="cart-header">
+        <h2>طلبك</h2>
+        <button id="closeCart" type="button" aria-label="إغلاق السلة">×</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer">
+        <div class="cart-total"><span>المجموع</span><strong id="cartTotal">0 أوقية</strong></div>
+        <button class="whatsapp-button" id="whatsappOrder" type="button">
+          إتمام الطلب عبر واتساب
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.2 16.6L2 22l5.5-1.2A11 11 0 0 0 20.5 3.5Zm-8.2 15.7a8.8 8.8 0 0 1-4.5-1.2l-.3-.2-3.3.7.7-3.2-.2-.3A8.9 8.9 0 1 1 12.3 19.2Zm4.9-6.6c-.3-.1-1.6-.8-1.8-.9-.3-.1-.5-.1-.7.2-.2.2-.7.9-.9 1-.2.2-.3.2-.6.1a7 7 0 0 1-2.1-1.3 7.7 7.7 0 0 1-1.4-1.8c-.2-.3 0-.5.1-.6l.4-.5.2-.4c.1-.2 0-.4 0-.5l-.8-2c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.2.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.1.2-1.2-.1-.2-.3-.3-.6-.4Z"/></svg>
+        </button>
+      </div>
+    </aside>
+
+    <a class="floating-whatsapp" href="https://wa.me/22234342784" target="_blank" rel="noopener" aria-label="التواصل عبر واتساب">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.2 16.6L2 22l5.5-1.2A11 11 0 0 0 20.5 3.5Zm-8.2 15.7a8.8 8.8 0 0 1-4.5-1.2l-.3-.2-3.3.7.7-3.2-.2-.3A8.9 8.9 0 1 1 12.3 19.2Zm4.9-6.6c-.3-.1-1.6-.8-1.8-.9-.3-.1-.5-.1-.7.2-.2.2-.7.9-.9 1-.2.2-.3.2-.6.1a7 7 0 0 1-2.1-1.3 7.7 7.7 0 0 1-1.4-1.8c-.2-.3 0-.5.1-.6l.4-.5.2-.4c.1-.2 0-.4 0-.5l-.8-2c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.2.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.1.2-1.2-.1-.2-.3-.3-.6-.4Z"/></svg>
+    </a>
+
+    <script src="app.js"></script>
+  </body>
+</html>
